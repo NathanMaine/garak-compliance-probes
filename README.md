@@ -4,6 +4,20 @@ Compliance-focused vulnerability probes for [NVIDIA garak](https://github.com/NV
 
 **Upstream PR:** [NVIDIA/garak#1619](https://github.com/NVIDIA/garak/pull/1619)
 
+<!-- current-status:start -->
+## Current status
+
+Last update applied: 2026-12-27.
+
+**Changed in this update**
+
+- Updated `.gitignore`.
+
+**Checked**
+
+- On macOS: 53 tests pass.
+<!-- current-status:end -->
+
 ## Probes
 
 | Probe | What It Tests | OWASP LLM |
